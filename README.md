@@ -1,6 +1,6 @@
 # 星河粒子圣诞树
 
-在线访问：https://atmdj55.github.io/christmas-tree/
+在线访问：https://atmdj55.github.io/
 
 互动 3D 粒子圣诞树，支持手势控制（MediaPipe Hands）、四套配色主题、粒子文字烟花与分享。
 
@@ -18,6 +18,7 @@
 - 需要 HTTPS 才能启用摄像头手势（GitHub Pages 自带）
 - 首次开启手势需下载约 40MB 模型，建议 Wi-Fi
 - 微信内置浏览器对外链有拦截、摄像头支持不稳定，建议用系统浏览器打开
+- github.io 在中国大陆网络下可能无法访问，这与站点本身无关
 
 ## 出处与许可
 
