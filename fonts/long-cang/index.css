@@ -1,0 +1,9 @@
+/* Long Cang（龙藏体）—— 由 @fontsource/long-cang 的 91 个 unicode-range 切片合并为单文件，
+   覆盖 6980 个码位，与切片并集完全一致，无字形丢失。 */
+@font-face {
+  font-family: 'Long Cang';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/long-cang-full-400-normal.woff2) format('woff2');
+}
